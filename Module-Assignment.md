@@ -66,7 +66,7 @@ Content-Type: application/json
 }
 ```
 
-Check the result at http://<domain>/web#action=90&model=assignment_submission
+Check the result at http://localhost:8069/web#action=90&model=assignment_submission
 
 ---
 
