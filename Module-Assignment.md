@@ -19,10 +19,10 @@ and set stmp config values in `email_server_config` module (`email_server_config
 #### 1.Create a course > create an assignment and its criteria. 
 
 #### 2. Register a student (module portal_student_management): 
+```http
 POST http://localhost:8069/api/student/register
 Content-Type: application/json
 
-```json
 {
     "email": <student's email>,
     "name": <student's name>,
@@ -32,10 +32,10 @@ Content-Type: application/json
 ```
 
 #### 3. Login (submission api will authenticate using access_token from cookie)
+```http
 POST http://localhost:8069//api/student/login
 Content-Type: application/json
 
-```json
 {
     "email":  <student's email>,
     "password": <student password>
@@ -43,11 +43,10 @@ Content-Type: application/json
 ```
 
 #### 4. Enroll a course
-
+```http
 POST http://localhost:8069/api/course_management/enroll
 Content-Type: application/json
 
-```json
 {
     "student_id": <student's id>,
     "course_id": <course's id>
@@ -55,10 +54,10 @@ Content-Type: application/json
 ```
 
 ### 5. Submit your submsision
+```http
 POST http://localhost:8069/api/v1/assignment/submission
 Content-Type: application/json
     
-```json
 {
     "assignment_id": <assignment's id>, 
     "student_id": <student's id>,
@@ -80,15 +79,3 @@ Click on the Submit button on the left top conner to save the final result to th
 If an error occurs while sending a grading notification email or request, a popover should appear at the top right corner of the window.  Please check the error and refresh the page to verify whether the submission result has been saved. Currenlty there's no mechanism to re-send notification emails/requests.  
 You can not re-grade a submission.  
 
-
-```http
-POST http://localhost:8069/api/student/register
-Content-Type: application/json
-
-{
-    "email": <student's email>,
-    "name": <student's name>,
-    "password": <student password>,
-    "password_confirm": <student password>
-}
-```
