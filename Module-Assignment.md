@@ -79,3 +79,16 @@ Make sure that you grade all the criteria.
 Click on the Submit button on the left top conner to save the final result to the submission. This button's only clickable when there is no criterion with "Not Graded".  
 If an error occurs while sending a grading notification email or request, a popover should appear at the top right corner of the window.  Please check the error and refresh the page to verify whether the submission result has been saved. Currenlty there's no mechanism to re-send notification emails/requests.  
 You can not re-grade a submission.  
+
+
+```http
+POST http://localhost:8069/api/student/register
+Content-Type: application/json
+
+{
+    "email": <student's email>,
+    "name": <student's name>,
+    "password": <student password>,
+    "password_confirm": <student password>
+}
+```
