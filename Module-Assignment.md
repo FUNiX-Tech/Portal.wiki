@@ -78,3 +78,4 @@ Click on a criterion then start grading.
 Make sure that you grade all the criteria. 
 Click on the Submit button on the left top conner to save the final result to the submission. This button only be clickable when there is no criterion with "Not Graded".  
 If an error occurs while sending a grading notification email or request, a popover should appear at the top right corner of the window.  Please check the error and refresh the page to verify whether the submission result has been saved.  
+You can not re-grade a submission.  
