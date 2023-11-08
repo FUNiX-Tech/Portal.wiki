@@ -2,7 +2,7 @@
 - In Odoo, date handling involves two distinct formats: the server date format, used for internalization operations such as interactions with the database and APIs, and the display date format, which is language-specific.
 
 1. Server date format
-- The system date format in Odoo adheres to the ISO 8601 standard, which is YYYY-MM-DD (Year-Month-Day). This format is integral to internal operations, including interactions with the database and APIs. It plays a crucial role in maintaining data consistency and integrity within the system.
+- The system date format in Odoo adheres to YYYY-MM-DD (Year-Month-Day). This format is integral to internal operations, including interactions with the database and APIs. It plays a crucial role in maintaining data consistency and integrity within the system.
 
 - It's essential to understand that altering the system date format directly within the Odoo source code is not advisable. Doing so can introduce complications and conflicts, potentially affecting the functionality of various modules and APIs.
 
