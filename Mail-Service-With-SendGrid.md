@@ -26,5 +26,6 @@ Finally, content of email (body). It can string or html, if you want to use vari
 
 ***
 Note: the current service key using with name "Mail Service" and it's value is api_key
+
 Thanks for reading! 
 
