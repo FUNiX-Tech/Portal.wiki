@@ -4,9 +4,9 @@ Into "__manifest__.py "file:
 
 Adding mail_service and service_key module to "depends": [...your dependencies, "mail_service", "service_key"]
 
-Creating a method in your model to send email
+#Creating a method in your model to send email
 
-class ModelClass(models.Model):
+ class ModelClass(models.Model):
     
     _name = "model_name"
 
@@ -37,7 +37,7 @@ After all that, using your context you need! (creating a course, updating a cour
 ***
 #Ex
 
-class CourseName(models.Model):
+ class CourseName(models.Model):
 
     _name = "course_name"
 
