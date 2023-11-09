@@ -40,7 +40,7 @@ class CourseName(models.Model):
     def create_new_course_and_send_email(self):
         self.env["mail_service"].send_email_with_sendgrid(
             self.env["service_key_configuration"],
-            "minhhoangbuingo501@gmail.com",
+            "my_test_mail@gmail.com",
             "Welcome my website again",
             """We've updated our courses!""",
         )
