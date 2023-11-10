@@ -4,7 +4,7 @@ https://ngrok.com > register > login
 ### Download
 https://dashboard.ngrok.com/get-started/setup > Download ngrok for Linux > ngrok-v3-stable-linux-amd64.tgz
 
-I am not using windows but I think every steps are almost the same. 
+I am not using windows but I think all steps are almost the same. 
 
 ### install and run
 Unzip
