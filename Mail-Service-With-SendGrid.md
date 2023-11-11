@@ -87,11 +87,7 @@ With this example, I send email everytime I create a new Course Name
 -Object: course_name
 
 #Adding chatter log to your form views
-
-   <record id="view_course_name_form" model="ir.ui.view">
-            <field name="name">course_name.form</field>
-            <field name="model">course_name</field>
-            <field name="arch" type="xml">
+...
                 <form>
                     <sheet>
                         <group>
@@ -104,8 +100,7 @@ With this example, I send email everytime I create a new Course Name
               <field name="message_ids" widget="mail_thread"/>
              </div>  
                 </form>
-            </field>
-    </record>
+....
 
 ***
 Note: the current service key using with name "Mail Service" and it's value is api_key
