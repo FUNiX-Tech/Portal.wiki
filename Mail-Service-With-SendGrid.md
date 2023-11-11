@@ -91,6 +91,7 @@ With this example, I send email everytime I create a new Course Name
 
 ##Adding chatter log to your form views
 
+...
 
                 <form>
                     <sheet>
@@ -104,8 +105,8 @@ With this example, I send email everytime I create a new Course Name
               <field name="message_ids" widget="mail_thread"/>
              </div>
                 </form>
-            </field>
-    </record>
+
+...
 
 
 ***
