@@ -86,21 +86,27 @@ With this example, I send email everytime I create a new Course Name
 
 -Object: course_name
 
-#Adding chatter log to your form views
-...
+##Adding chatter log to your form views
+<record id="view_course_name_form" model="ir.ui.view">
+            <field name="name">course_name.form</field>
+            <field name="model">course_name</field>
+            <field name="arch" type="xml">
                 <form>
                     <sheet>
                         <group>
                             <field name="name"/>
                         </group>
+
                     </sheet>
             <div class="oe_chatter">
               <field name="activity_ids" />
               <field name="message_follower_ids" groups="base.group_user"/>
               <field name="message_ids" widget="mail_thread"/>
-             </div>  
+             </div>
                 </form>
-....
+            </field>
+    </record>
+
 
 ***
 Note: the current service key using with name "Mail Service" and it's value is api_key
