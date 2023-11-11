@@ -98,13 +98,11 @@ With this example, I send email everytime I create a new Course Name
                             <field name="name"/>
                         </group>
                     </sheet>
-           <!--Your chatter log -->
             <div class="oe_chatter">
               <field name="activity_ids" />
               <field name="message_follower_ids" groups="base.group_user"/>
               <field name="message_ids" widget="mail_thread"/>
              </div>  
-           <!--Your chatter log -->
                 </form>
             </field>
     </record>
