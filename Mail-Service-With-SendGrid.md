@@ -100,7 +100,6 @@ With this example, I send email everytime I create a new Course Name
                         <group>
                             <field name="name"/>
                         </group>
-
                     </sheet>
             <div class="oe_chatter">
               <field name="activity_ids" />
