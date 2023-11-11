@@ -43,8 +43,11 @@ After all that, using your context you need! (creating a course, updating a cour
 #Ex
 
 class CourseName(models.Model):
+
     _name = "course_name"
+
     _inherit = ["mail.thread", "mail.activity.mixin"]
+
     name = fields.Char(string="Course Name", required=True)
 
     def create_new_course_and_send_email(self, course_name):
@@ -87,6 +90,7 @@ With this example, I send email everytime I create a new Course Name
 -Object: course_name
 
 ##Adding chatter log to your form views
+
 <record id="view_course_name_form" model="ir.ui.view">
             <field name="name">course_name.form</field>
             <field name="model">course_name</field>
