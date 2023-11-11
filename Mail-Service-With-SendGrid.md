@@ -97,7 +97,6 @@ With this example, I send email everytime I create a new Course Name
                         <group>
                             <field name="name"/>
                         </group>
-
                     </sheet>
            <!--Your chatter log>
             <div class="oe_chatter">
