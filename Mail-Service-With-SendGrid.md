@@ -91,10 +91,7 @@ With this example, I send email everytime I create a new Course Name
 
 ##Adding chatter log to your form views
 
-<record id="view_course_name_form" model="ir.ui.view">
-            <field name="name">course_name.form</field>
-            <field name="model">course_name</field>
-            <field name="arch" type="xml">
+
                 <form>
                     <sheet>
                         <group>
