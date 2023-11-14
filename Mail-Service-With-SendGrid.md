@@ -56,7 +56,7 @@ ref_model: the model that uses mail module
 
 object: an instance of your model
 
-email_from: the email sender
+email_from: the email sender, put its value is "" if you are going to use email of Odoo account!
 
 After all that, using your context you need! (creating a course, updating a course, etc)
 
