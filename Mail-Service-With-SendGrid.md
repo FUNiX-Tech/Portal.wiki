@@ -18,10 +18,17 @@ Adding mail_service, mail and service_key modules to "depends": [...your depende
     def call_send_email(self,object):
         self.env["mail_service"].send_email_with_sendgrid(
             self.env["service_key_configuration"],
-            "receiver@gmail.com",
-            "mail_title",
-            "mail_body_html_or_string",
-            object
+                recipient_email,
+                email_cc,
+                title,
+                subject,
+                body,
+                description,
+                external_link,
+                external_text,
+                ref_model,
+                object,
+                email_from
         )
 
 ***
@@ -29,13 +36,27 @@ Adding mail_service, mail and service_key modules to "depends": [...your depende
 With call_send_email is a function which optional created func and call send_email_with_sendgrid method from
 mail_service module. 
 
-You only change receiver@gmail.com by another email that you want to send it
+recipient_email: the email of receiver
 
-Next, mail_title is title's email
+email_cc:  More than one receiver
 
-Content of email (body). It can string or html, if you want to use variables into it => using f-string (passing variable)
+title: Mail template title 
 
-Finally, object  is using method send mail. (class instance)
+subject: the subject of email
+
+body: your email content that is a html content
+
+description: a description for email
+
+external_link: the link for button which refers to external page , if you don't use button put its value is False
+
+external_text: the text of external_link button, if you don't use button put its value is False 
+
+ref_model: the model that uses mail module 
+
+object: an instance of your model
+
+email_from: the email sender
 
 After all that, using your context you need! (creating a course, updating a course, etc)
 
@@ -53,7 +74,9 @@ class CourseName(models.Model):
     def create_new_course_and_send_email(self, course_name):
         self.env["mail_service"].send_email_with_sendgrid(
             self.env["service_key_configuration"],
-            "test@gmail.com",
+            "test1@gmail.com",
+            "test2@gmail.com,test3@funix.edu.vn",
+            "Ban tuyển sinh",
             "Welcome my website again",
             """<div>
             <h2>Hello from my website>
@@ -61,8 +84,13 @@ class CourseName(models.Model):
             <p>I hope you happy with that</p>
             <strong>Thank you!</strong>
             <div>""",
+            "My description",
+            "funix.edu.vn",
+            "Truy cập thông tin phiên tư vấn trên Portal",
+            "test_sendgrid.model_course_name",
             course_name,
-        )
+            "sender@gmail.com"
+
     
     @api.model
     def create(self, vals):
@@ -74,20 +102,6 @@ class CourseName(models.Model):
 
 
 With this example, I send email everytime I create a new Course Name
-
-- Title: Welcome my website again
-
-- Receiver: test@gmail.com
-
-- Mail Content: 
-          <div>
-            <h2>Hello from my website>
-            <h3>We've have updated my course</h3>
-            <p>I hope you happy with that</p>
-            <strong>Thank you!</strong>
-          <div>
-
--Object: course_name
 
 ##Adding chatter log to your form views
 
