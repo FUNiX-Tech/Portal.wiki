@@ -38,9 +38,9 @@ mail_service module.
 
 recipient_email: the email of receiver
 
-email_cc:  More than one receiver
+email_cc:  More than one receiver, string  seperates by one comma "mail1@gmail.com,mail2@gmail.com,mail3@gmail.com,..."
 
-title: Mail template title 
+title: Mail template title
 
 subject: the subject of email
 
