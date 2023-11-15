@@ -79,7 +79,7 @@ class CourseName(models.Model):
             "Ban tuyển sinh",
             "Welcome my website again",
             """<div>
-            <h2>Hello from my website>
+            <h2>Hello from my website</h2>
             <h3>We've have updated my course</h3>
             <p>I hope you happy with that</p>
             <strong>Thank you!</strong>
