@@ -10,7 +10,7 @@ from odoo.addons.portal_student_management.middlewares.middlewares import verify
 
 
 class Callmiddleware(http.Controller):
-    @http.route('/api/student/verify',auth='public',methods=['POST'],type='http',cors='*',csrf=False)
+    @http.route('/api/student/feedback',auth='public',methods=['POST'],type='http',cors='*',csrf=False)
     @verify_access_token
     def student_access_token_info(self,*args,**kwargs):
         # middleware will have user_info returned from LMS verification.
