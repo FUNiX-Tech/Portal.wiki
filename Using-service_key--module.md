@@ -14,6 +14,7 @@
 (KEY_NAME that you named)
 
 - If you in controller, using this way
+
  env = http.request.env 
  service_key_config = env["service_key_configuration"].sudo()
  value = service_key_config.get_api_key_by_service_name(KEY_NAME)
