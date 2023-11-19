@@ -1,7 +1,6 @@
 ## Module Service Key saves Name-Value pair (ex: API_NAME-API_VALUE)
 
 #Rules of name:
-- At least 6 characters 
 - UPPERCASE 
 - Can contain (0-9), (A-Z), (Underscore _ ), but other special characters are not 
 - Each word, separating by underscore _ (EX: MAIL_SERVICE, URL_BASE, PORTAL_API, PORTAL_URL...)
