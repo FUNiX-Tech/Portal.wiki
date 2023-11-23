@@ -78,3 +78,16 @@ Content-Type: application/json
     "course_code": "py"
 } 
 ```
+Thêm submission_id để lấy submission cũ: 
+```http
+
+POST http://localhost:8069/api/v1/project/user
+Content-Type: application/json
+    
+{
+    "project_name": "pj3",
+    "email": "user1@example.com", 
+    "course_code": "py",
+    "submission_id": 9
+} 
+```
