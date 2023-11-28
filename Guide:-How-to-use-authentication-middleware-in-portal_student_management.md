@@ -14,7 +14,7 @@ class Callmiddleware(http.Controller):
     @verify_access_token
     def student_access_token_info(self,*args,**kwargs):
         # middleware will have user_info returned from LMS verification.
-        user_info = kwargs['user_info']
+        user_info = kwargs['user_info'] # username, email, name
 
         # .... Logic của controllers
 ```
