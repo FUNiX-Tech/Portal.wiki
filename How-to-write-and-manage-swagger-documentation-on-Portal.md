@@ -1,8 +1,6 @@
 # Table of Contents
 1. [Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification)](#structure-of-swagger-file-based-on-oas-300-openapi-specification)
    1. [Metadata](#metadata)
-      - [OpenAPI Version](#openapi-version)
-      - [Info Section](#info-section)
    2. [Server](#server)
    3. [Tags](#tags)
    4. [Path](#path)
