@@ -9,6 +9,13 @@
    7. [Responses](#responses)
    8. [Using $ref](#using-ref)
 2. [Workflow and Management Swagger File on git and SwaggerHub](#workflow-and-management-swagger-file-on-git-and-swaggerhub)
+   1. [Pull the latest Swagger file from Git on branch ____](#1-pull-the-latest-swagger-file)
+   2. [Edit Swagger file following the structure and OAS 3.0.0 standard](#2-edit-swagger-file)
+   3. [Update Swagger file to SwaggerHub using swaggerhub-cli](#3-update-swagger-file-to-swaggerhub)
+   4. [Check and verify the change on Swagger UI docs](#4-check-and-verify-the-change)
+   5. [Commit and push changes to GitHub branch ____](#5-commit-and-push-changes)
+
+
 ## Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification) 
 We can write OpenAPI definitions in [YAML](https://en.wikipedia.org/wiki/YAML) or [JSON](https://en.wikipedia.org/wiki/JSON). But this documentation we will be applied YAML standard
 
