@@ -10,10 +10,10 @@
    8. [Using $ref](#using-ref)
 2. [Workflow and Management Swagger File on git and SwaggerHub](#workflow-and-management-swagger-file-on-git-and-swaggerhub)
    1. [Pull the latest Swagger file from Git on branch ____](#pull-swagger-file)
-   2. [Edit Swagger file following the structure and OAS 3.0.0 standard](#edit-swagger-file-follow-the-structure-and-oas-300-standard-mention-above)
-   3. [Update Swagger file to SwaggerHub using swaggerhub-cli](#3-update-swagger-file-to-swaggerhub)
-   4. [Check and verify the change on Swagger UI docs](#4-check-and-verify-the-change)
-   5. [Commit and push changes to GitHub branch ____](#5-commit-and-push-changes)
+   2. [Edit swagger file](#edit-swagger-file)
+   3. [Use swaggerhub-cli to manage file](#use-swaggerhub-cli-to-manage-file)
+   4. [Check and verify](#check-and-verify)
+   5. [Commit change to git](#commit-chang-to-git)
 
 
 ## Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification) 
@@ -68,7 +68,7 @@ When you document an API, it is common to have some features which you use acros
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/b29e2ff8-f416-431c-a676-3fe4c55c6a15)
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/4d2c8ec3-99e3-427c-94f9-be4f0276e54c)
  *Note: you can leverage ChatGPT to translate from existing API in controllers of Odoo to format OAS 3.0.0 of Swagger file faster
-### User swaggerhub-cli to manage file
+### Use swaggerhub-cli to manage file
  *After updating your api documentation in swagger.yaml file, we will use swaggerhub-cli to update the swagger file to swaggerhub following all steps below:
  * Prerequisite: installed nodejs
  * Install swaggerhub-cli:
