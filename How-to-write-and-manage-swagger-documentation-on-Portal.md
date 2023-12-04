@@ -56,6 +56,7 @@ When you document an API, it is common to have some features which you use acros
 
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/a6ce0902-1088-40e3-ba67-11d47a56471c)
 
+<hr />
 ## Workflow and Management Swagger File on git and SwaggerHub
 
 
