@@ -43,13 +43,18 @@ If an operation sends a request body, use the requestBody keyword to describe th
 
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/649f0dbf-974f-45b1-8432-bdd6c6fb8bd1)
 
-###Responses:
+### Responses:
 
 For each operation, you can define possible status codes, such as 200 OK or 404 Not Found, and the response body schema. Schemas can be defined inline or referenced via [$ref](https://swagger.io/docs/specification/using-ref/). You can also provide example responses for different content types:
 
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/0d4285e8-f14a-4a17-9c9a-b2208c05676e)
 
 ### Using $ref:
+When you document an API, it is common to have some features which you use across several of API resources. In that case, you can create a snippet for such elements in order to use them multiple times when you need it. With OpenAPI 3.0, you can reference a definition hosted on any location. It can be the same server, or another one – for example, GitHub, SwaggerHub, and so on. To reference a definition, use the $ref keyword, for example, i defines a reference schema for course enroll to use it in three api operations:
+
+![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/c7909d4c-4e45-4be9-95b2-6c541d8e4118)
+
+![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/a6ce0902-1088-40e3-ba67-11d47a56471c)
 
 
 
