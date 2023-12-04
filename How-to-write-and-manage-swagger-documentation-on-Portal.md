@@ -1,3 +1,18 @@
+# Table of Contents
+1. [Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification)](#structure-of-swagger-file-based-on-oas-300-openapi-specification)
+   1. [Metadata](#metadata)
+      - [OpenAPI Version](#openapi-version)
+      - [Info Section](#info-section)
+   2. [Server](#server)
+   3. [Tags](#tags)
+   4. [Path](#path)
+   5. [Parameters](#parameters)
+   6. [Request Body](#request-body)
+   7. [Responses](#responses)
+   8. [Using $ref](#using-ref)
+2. [Workflow and Management Swagger File on git and SwaggerHub](#workflow-and-management-swagger-file-on-git-and-swaggerhub)
+
+
 ## Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification) 
 We can write OpenAPI definitions in [YAML](https://en.wikipedia.org/wiki/YAML) or [JSON](https://en.wikipedia.org/wiki/JSON). But this documentation we will be applied YAML standard
 ### Metadata:
