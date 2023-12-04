@@ -53,7 +53,7 @@ When you document an API, it is common to have some features which you use acros
 
 ---------------
 ## Workflow and Management Swagger File on git and SwaggerHub
-1. Pull the lastest swagger file from git on branch 
+1. Pull the lastest swagger file from git on branch ____
 2. Edit swagger file follow the structure and OAS 3.0.0 standard mention above
  * To check and validate yaml file which work on localhost as your expectation or not , please install "OPENAPI (Swagger) Editor" in VS code, it will offer a clear swagger UI to display your code.
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/b29e2ff8-f416-431c-a676-3fe4c55c6a15)
@@ -69,18 +69,19 @@ npm install -g swaggerhub-cli
 ```
 swaggerhub configure
 ```
- *Specify the key here:
+ * Specify the key here:
 
 ```
 ? SwaggerHub URL: https://api.swaggerhub.com
 ? API Key: <paste your key>
 ```
- *Update an existing API docs:
+ * Update an existing API docs:
 ```
 swaggerhub api:update OWNER/API_NAME/VERSION --file swagger.yaml --visibility private
 ```
 swagger.yaml : path of file swagger.yaml
-
+4. Check and verify the change on [Swagger UI docs]() to make sure your alternation was applied.
+5. After push and verify file to SwaggerHub sucessfully, please commit change and push it to github branch _____ to store the change of the swagger.yaml file
 
 
 
