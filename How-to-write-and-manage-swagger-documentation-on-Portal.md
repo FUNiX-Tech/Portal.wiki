@@ -9,7 +9,7 @@
    7. [Responses](#responses)
    8. [Using $ref](#using-ref)
 2. [Workflow and Management Swagger File on git and SwaggerHub](#workflow-and-management-swagger-file-on-git-and-swaggerhub)
-   1. [Pull the latest Swagger file from Git on branch ____](#pull-the-latest-swagger-file)
+   1. [Pull the latest Swagger file from Git on branch ____](#pull-swagger-file)
    2. [Edit Swagger file following the structure and OAS 3.0.0 standard](#edit-swagger-file-follow-the-structure-and-oas-300-standard-mention-above)
    3. [Update Swagger file to SwaggerHub using swaggerhub-cli](#3-update-swagger-file-to-swaggerhub)
    4. [Check and verify the change on Swagger UI docs](#4-check-and-verify-the-change)
