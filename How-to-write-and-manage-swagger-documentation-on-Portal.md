@@ -80,7 +80,9 @@ swaggerhub configure
 swaggerhub api:update OWNER/API_NAME/VERSION --file swagger.yaml --visibility private
 ```
 swagger.yaml : path of file swagger.yaml
+
 4. Check and verify the change on [Swagger UI docs]() to make sure your alternation was applied.
+
 5. After push and verify file to SwaggerHub sucessfully, please commit change and push it to github branch _____ to store the change of the swagger.yaml file
 
 
