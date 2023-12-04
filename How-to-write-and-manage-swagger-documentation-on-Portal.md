@@ -30,12 +30,28 @@ The paths section defines individual endpoints (paths) in your API, and the HTTP
 
 We can define some other information such as summary, description, operationId (Id of api path) to describe our api more detailed
 
-###Parameters:
+### Parameters:
 Operations can have parameters passed via URL path like (/users/**{userId}**), query string (/users?**role=admin**), headers (X-CustomHeader: Value) or cookies (Cookie: debug=0). You can define the parameter data types, format, whether they are required or optional, and other details. Like the example of search organization operation below:
 
 ![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/f760bb6b-b348-4747-902f-09c28637b8da)
 
-Note: Because parameter org_name is query string, so the value of "in" key is query. if this is part of path, the value of "in" will be path.
+Note: Because parameter org_name is query string, so the value of "in" key is query. if this is path variable type, the value of "in" will be path.
+
+### Request Body:
+
+If an operation sends a request body, use the requestBody keyword to describe the body content and media type.
+
+![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/649f0dbf-974f-45b1-8432-bdd6c6fb8bd1)
+
+###Responses:
+
+For each operation, you can define possible status codes, such as 200 OK or 404 Not Found, and the response body schema. Schemas can be defined inline or referenced via [$ref](https://swagger.io/docs/specification/using-ref/). You can also provide example responses for different content types:
+
+![image](https://github.com/FUNiX-Tech/Portal/assets/128832701/0d4285e8-f14a-4a17-9c9a-b2208c05676e)
+
+### Using $ref:
+
+
 
 
 
