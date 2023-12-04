@@ -79,7 +79,7 @@ swaggerhub configure
 ```
 swaggerhub api:update OWNER/API_NAME/VERSION --file swagger.yaml --visibility private
 ```
-swagger.yaml : path of file swagger.yaml
+_swagger.yaml : path of file swagger.yaml_
 
 4. Check and verify the change on [Swagger UI docs]() to make sure your alternation was applied.
 
