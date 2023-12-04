@@ -1,0 +1,1 @@
+## Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification) 
