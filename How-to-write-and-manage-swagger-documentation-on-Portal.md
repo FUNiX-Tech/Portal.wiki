@@ -13,7 +13,7 @@
    2. [Edit swagger file](#edit-swagger-file)
    3. [Use swaggerhub-cli to manage file](#use-swaggerhub-cli-to-manage-file)
    4. [Check and verify](#check-and-verify)
-   5. [Commit change to git](#commit-chang-to-git)
+   5. [Commit change to git](#commit-change-to-git)
 
 
 ## Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification) 
