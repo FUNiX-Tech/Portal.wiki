@@ -15,7 +15,7 @@
    4. [Check and verify](#check-and-verify)
    5. [Commit change to git](#commit-change-to-git)
 
-
+# Link Swagger Doc: [Swagger UI docs](https://app.swaggerhub.com/apis-docs/PhanHoangAn/portal-api_swagger_documentation/1.0.0)
 ## Structure of Swagger File based on OAS 3.0.0 (OpenApi Specification) 
 We can write OpenAPI definitions in [YAML](https://en.wikipedia.org/wiki/YAML) or [JSON](https://en.wikipedia.org/wiki/JSON). But this documentation we will be applied YAML standard
 
@@ -61,7 +61,7 @@ When you document an API, it is common to have some features which you use acros
 ---------------
 ## Workflow and Management Swagger File on git and SwaggerHub
 ### Pull swagger file
- * Pull the lastest swagger file from git on branch ____
+ * Pull the lastest swagger file from git on branch *develop*
 ### Edit swagger file
  * Edit swagger file follow the structure and OAS 3.0.0 standard mention above
  * To check and validate yaml file which work on localhost as your expectation or not , please install "OPENAPI (Swagger) Editor" in VS code, it will offer a clear swagger UI to display your code.
@@ -83,19 +83,19 @@ swaggerhub configure
 
 ```
 ? SwaggerHub URL: https://api.swaggerhub.com
-? API Key: <paste your key>
+? API Key: 201029ac-3b1c-4639-80fd-ec51cf579e4a
 ```
  * Update an existing API docs:
 ```
-swaggerhub api:update OWNER/API_NAME/VERSION --file swagger.yaml --visibility private
+swaggerhub api:update PhanHoangAn/portal-api_swagger_documentation/1.0.0 --file swagger.yaml 
 ```
 _swagger.yaml : path of file swagger.yaml_
 
 ### Check and verify
- * Check and verify the change on [Swagger UI docs]() to make sure your alternation was applied.
+ * Check and verify the change on [Swagger UI docs](https://app.swaggerhub.com/apis-docs/PhanHoangAn/portal-api_swagger_documentation/1.0.0) to make sure your alternation was applied.
 
 ### Commit change to git
- * After push and verify file to SwaggerHub sucessfully, please commit change and push it to github branch _____ to store the change of the swagger.yaml file
+ * After push and verify file to SwaggerHub sucessfully, please commit the change and push it on your branch, create the PR for merging the change to develop branch to store the change of the swagger.yaml file on github
 
 
 
