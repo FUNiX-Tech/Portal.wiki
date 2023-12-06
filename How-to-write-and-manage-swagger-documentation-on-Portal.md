@@ -61,7 +61,7 @@ When you document an API, it is common to have some features which you use acros
 ---------------
 ## Workflow and Management Swagger File on git and SwaggerHub
 ### Pull swagger file
- * Pull the lastest swagger file from git on branch *develop*
+ * Pull the lastest swagger file from git on branch **develop**
 ### Edit swagger file
  * Edit swagger file follow the structure and OAS 3.0.0 standard mention above
  * To check and validate yaml file which work on localhost as your expectation or not , please install "OPENAPI (Swagger) Editor" in VS code, it will offer a clear swagger UI to display your code.
