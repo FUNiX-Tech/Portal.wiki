@@ -187,10 +187,12 @@ export class JsDashboard extends Component {
           {
             label: "Number of students",
             data: data.map((row) => row.student_ids.length),
+            backgroundColor: "rgba(75, 192, 192, 0.5)", // Thêm màu sắc cho thanh bar
           },
           {
             label: "Number of Courses",
             data: data.map((row) => row.course_ids.length),
+            backgroundColor: "rgba(255, 99, 132, 0.5)", // Thêm màu sắc cho thanh bar
           },
         ],
       },
