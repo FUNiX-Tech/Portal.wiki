@@ -9,18 +9,21 @@
 #How to get the saved values
 
  In your depends [...your depends module, "service_key"]
--  value = self.env["service_key_configuration"].get_api_key_by_service_name(KEY_NAME)
+```
+value = self.env["service_key_configuration"].get_api_key_by_service_name(KEY_NAME)
 
-  (KEY_NAME that you named)
+# KEY_NAME that you named
+```
+  
 
 - If you in controller, using this way
-
+```python
   env = http.request.env 
 
   service_key_config = env["service_key_configuration"].sudo()
 
   value = service_key_config.get_api_key_by_service_name(KEY_NAME)
- 
+ ```
 => Using this value in your module.
 
    Thanks for reading!
